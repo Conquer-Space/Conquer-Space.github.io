@@ -19,7 +19,7 @@ var searchData=
   ['mesh_2ecpp_16',['mesh.cpp',['../mesh_8cpp.html',1,'']]],
   ['mesh_2eh_17',['mesh.h',['../mesh_8h.html',1,'']]],
   ['model_2ecpp_18',['model.cpp',['../model_8cpp.html',1,'']]],
-  ['model_2eh_19',['model.h',['../engine_2graphics_2model_8h.html',1,'(Global Namespace)'],['../core_2components_2model_8h.html',1,'(Global Namespace)']]],
+  ['model_2eh_19',['model.h',['../core_2components_2model_8h.html',1,'(Global Namespace)'],['../engine_2graphics_2model_8h.html',1,'(Global Namespace)']]],
   ['modelloader_2ecpp_20',['modelloader.cpp',['../modelloader_8cpp.html',1,'']]],
   ['modelloader_2eh_21',['modelloader.h',['../modelloader_8h.html',1,'']]],
   ['modelscene_2ecpp_22',['modelscene.cpp',['../modelscene_8cpp.html',1,'']]],
